@@ -1,6 +1,6 @@
 {
   "name": "ayd1_ht1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "API REST AYD1 v1.0.0",
   "main": "index.js",
   "scripts": {

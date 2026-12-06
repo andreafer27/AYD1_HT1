@@ -5,7 +5,7 @@ const PORT = 3000;
 app.get('/', (req, res) => {
   res.json({
     nombre: 'Andrea Fernanda Hernández Xoná',
-    cancion_favorita: 'Sudden Shower'
+    album_favorito: 'minisode 1: Blue Hour',
   });
 });
 
