@@ -1,0 +1,21 @@
+{
+  "name": "ayd1_ht1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andreafer27/AYD1_HT1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/andreafer27/AYD1_HT1/issues"
+  },
+  "homepage": "https://github.com/andreafer27/AYD1_HT1#readme"
+}
