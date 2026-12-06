@@ -1,7 +1,7 @@
 {
   "name": "ayd1_ht1",
   "version": "1.0.0",
-  "description": "",
+  "description": "API REST AYD1 v1.0.0",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/andreafer27/AYD1_HT1/issues"
   },
-  "homepage": "https://github.com/andreafer27/AYD1_HT1#readme"
+  "homepage": "https://github.com/andreafer27/AYD1_HT1#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
